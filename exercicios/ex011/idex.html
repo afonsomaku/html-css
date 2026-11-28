@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias</title>
+</head>
+<body>
+    <h1>Colocando Imagens Dínamicas</h1>
+    <p>Verique os detalhes na imagem.</p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/foto-p.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-g.png" alt="imagem fléxivel">
+    </picture>
+    <h1>Colocando aúdios</h1>
+    <p>Vamos aprender a reproduzir aúdios em HTML.</p>
+    <audio preload="metadata" controls>
+        <source src="midia/happy-mistake.mp3" type="audio/mpeg">
+        <source src="midia/happy-mistake.ogg" type="audio/ogg">
+        <source src="midia/happy-mistake.wav" type="audio/wav"> <!--Tentar evitar arquivos wav porque são muitos pesados-->
+        <p>Seu navegador não tem suporte para reproduzir este aúdio. <a href="midia/happy-mistake.mp3">clique aqui para fazer o download do arquivo mp3.</a></p>
+    
+</body>
+</html>

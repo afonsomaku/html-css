@@ -1,0 +1,75 @@
+@charset "UTF-8";
+
+
+        @font-face {
+            font-family:idroid ; 
+            src: url(fontes/idroid.otf);
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: justify;
+            background-color:#84e1ad ;
+            margin: 0px;
+
+           
+        }
+        header {
+            background-image: linear-gradient(#37c374, #1a5d38);
+            padding: 10PX;
+            color: white;
+            box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.407);
+        }
+        h1 {
+            text-align: center;
+            
+        }
+        .display {
+            font-family: idroid;
+            background-image: linear-gradient( #d0efdf, #f7fcf9) ;
+        }
+        header > p {
+            text-align: center;
+        }
+        nav > a {
+            text-align: left;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+        nav > a:hover {
+            text-decoration: underline;
+        }
+        main {
+             background-color: white ;
+             max-width: 850px;
+             margin: auto;
+             padding: 10PX;
+             border-bottom-right-radius: 20px;
+             border-bottom-left-radius: 20px;
+             box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.405);
+        }
+        .sabermais {
+            background-color: #d0efdf;
+            padding: 10px;
+            border-radius: 20px;
+            margin: 10px;
+        }
+        li {
+            text-decoration: underline;
+        }
+        a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        footer {
+            background-color: #1a5c38;
+            padding: 10px;
+            color: white;
+            text-align: center;
+            margin-top: 10px;
+        }
+        footer > p {
+            margin: 0px;
+        }

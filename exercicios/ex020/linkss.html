@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+        /*
+            #  = id
+            .  = class
+            :  = pseudoclass
+            :: = pseudoelement
+            >  = children
+        */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        ul {
+            list-style: none;
+        }
+        h1 {
+            font-weight: normal;
+        }
+        a {
+            text-decoration: none;
+            color: darkblue;
+            font-weight: bold;
+        }
+        a:hover {
+            color: blue;
+            /*text-decoration: underline;*/
+        }
+        /*a:visited {
+            color: red;
+        }*/
+        a:active {
+            color: rgba(0, 0, 0, 0.725);
+        }
+        a::after {
+            content: "\1F517";
+        }
+        /* #rm::before {
+            content: " \2605 ";
+            color: gold;
+        }
+        #fr::before {
+            content: " \25C6 ";
+            color: silver;
+        }
+        #mn::before {
+            content: " \25CF ";
+            color: #cd7f32;
+        }
+        #as::before {
+            content: "\25CB";
+            color: gray;
+        }*/
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://www.realmadrid.com/en-US" target="_blank" id="rm">Site oficial do RealMardid</a></li>
+        <li><a href="https://www.acffiorentina.com/en" target="_blank" id="fr">Site oficial do Fiorentina</a></li>
+        <li><a href="https://www.manutd.com/en" target="_blank" id="mn">Site oficial do ManUNITED</a></li>
+        <li><a href="https://www.avfc.co.uk/" target="_blank" id="as">https://www.avfc.co.uk/</a></li>
+    </ul>
+    
+</body>
+</html>

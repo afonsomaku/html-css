@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+body {
+    background-color:rgb(255, 255, 255) ;
+    color: #263238;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+}
+h1 {
+    background-color: #1261B0;
+    color: white;
+    border-radius: 7px;
+    padding: 10px;
+}
+span {
+    color: #1261B0;
+}
+#principal {
+    background-color: #071B3A;
+    color: white;
+    
+}
+h2 {
+    color: #071B3A;
+}
+p {
+    text-align: justify;
+}
+.pg {
+    background-color: #E8F1FC;
+    padding: 10px;
+}
